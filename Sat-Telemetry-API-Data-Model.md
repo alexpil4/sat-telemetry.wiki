@@ -55,6 +55,7 @@ Describes the satellite, including its status and telemetry.
 |---------------|-------------|-------------------------------------------------------|
 | `id`          | `str`       | Unique identifier for the satellite                   |
 | `norad_id`    | `int`       | NORAD ID of the satellite                             |
+| `orbit`       | `str`       | Geocentric orbit classifications of the satellite     |
 | `name`        | `str`       | Name of the satellite                                 |
 | `status`      | `str`       | Operational status ("operational", "not operational") |
 | `telemetry`   | `Telemetry` | **Telemetry** object containing satellite data       |
