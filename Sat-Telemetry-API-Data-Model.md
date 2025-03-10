@@ -45,6 +45,7 @@ Represents the satellite's telemetry, including speed, temperature, power status
 | `power_status`    | `PowerStatus`| **PowerStatus** object                           |
 | `last_event`      | `LastEvent`  | **LastEvent** object                             |
 | `position`        | `Position`   | **Position** object                              |
+| `signal`          | `Signal`     | **Signal** object containing the signal data    |
 
 ---
 
@@ -83,3 +84,26 @@ API response for managing alerts.
 | `data`        | `Alert`    | **Alert** object containing the details of the alert |
 
 ---
+
+## 8. **Signal**
+Describes the signal data for the satellite, including power, noise ratio, and frequency.
+
+| Field               | Type        | Description                                             |
+|---------------------|-------------|---------------------------------------------------------|
+| `signal_power`      | `float`     | Signal power in dB (dB units, e.g., 25.0)                |
+| `signal_noise_ratio`| `float`     | Signal-to-noise ratio (SNR) in dB (e.g., 15.2)          |
+| `frequency_mhz`     | `float`     | Signal frequency in MHz (e.g., 14500.0)                 |
+| `last_signal_update`| `datetime`  | Date and time of the last signal update                 |
+
+---
+
+## 9. **Signal History**
+Contains the history of the last 10 signal measurements.
+
+| Field               | Type        | Description                                             |
+|---------------------|-------------|---------------------------------------------------------|
+| `signal_power`      | `float`     | Signal power in dB (dB units, e.g., 25.0)               |
+| `signal_noise_ratio`| `float`     | Signal-to-noise ratio (SNR) in dB (e.g., 15.2)          |
+| `frequency_mhz`     | `float`     | Signal frequency in MHz (e.g., 14500.0)                 |
+| `timestamp`         | `datetime`  | Date and time when the signal measurement was recorded  |
+
